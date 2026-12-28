@@ -24,7 +24,7 @@ In addition to sending the location data, the position can also be displayed and
 
 PouringCalculator calculates paint, pouring medium and water amounts for each color in an acrylic pour.
 
-[Privacy policy](PouringCalculator/Privacy.html#en) · [Datenschutzerklärung](PouringCalculator/Privacy.html#de)
+[Privacy policy](PouringCalculator/Privacy.html#en) · [Datenschutzerklärung](PouringCalculator/Privacy.html#de) · [Legal notice](PouringCalculator/Impressum.html#en) · [Impressum](PouringCalculator/Impressum.html#de)
 
 # Support Me
 
