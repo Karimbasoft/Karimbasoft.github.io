@@ -20,6 +20,12 @@ The location can be sent either as position coordinates or as a Google Maps link
 In addition to the SMS, an alarm tone can also be played to draw attention to yourself acoustically.
 In addition to sending the location data, the position can also be displayed and shared, e.g. via WhatsApp.
 
+## PouringCalculator
+
+PouringCalculator calculates paint, pouring medium and water amounts for each color in an acrylic pour.
+
+[Privacy policy](PouringCalculator/Privacy.html#en) · [Datenschutzerklärung](PouringCalculator/Privacy.html#de)
+
 # Support Me
 
 You can Support me on BuyMeACoffee:
